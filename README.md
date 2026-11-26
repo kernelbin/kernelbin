@@ -2,10 +2,9 @@
 # Hi 👋, I'm kernel.bin
 
 * 💬💡🎈ACMer / Former OIer, still learning new algorithms. [![Codeforces Rating](https://cfrating.ihcr.top/?user=kernel.bin&style=flat-square)](https://codeforces.com/profile/kernel.bin)
-* 🏫College student, now I major in computer science.
 * ⌨️Win32 programmer, I contribute to [ReactOS](https://github.com/reactos/reactos).
 * ❤️Interested in information security and CTF as well.
-* 🎮 I play Minecraft, Genshin Impact, Arknights and so on.
+* 🎮 I play Minecraft, Arknights and so on.
 
 📫 my email: 1160386205@qq.com
 
